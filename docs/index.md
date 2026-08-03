@@ -16,7 +16,7 @@ Ready to play? Choose your position:
 
 - **[Chaser & Keeper Guide](players/chaser-keeper.md)** - Score goals and defend your hoops
 - **[Beater Guide](players/beater.md)** - Control the dodgeballs and disrupt play  
-- **[Seeker Guide](players/seeker.md)** - Catch the flag to end the game
+- **[Seeker Guide](players/seeker.md)** - Catch the flag to score 30 points and trigger the endgame
 
 ## For Officials
 

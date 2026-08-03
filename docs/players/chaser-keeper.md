@@ -25,7 +25,7 @@ As a **Chaser** (white headband) or **Keeper** (green headband), your primary jo
 
 - **Initiating a Drive:** Your team is on offense when you gain possession of the volleyball.
 - **Advancing the Ball:** You must move the ball forward. You can't just hang back in your own half. You're expected to advance past midfield at a walking pace or faster. Stalling or intentionally delaying the game can result in a turnover (**Delay of Game** - Blue Card + Turnover).
-- **Resetting:** You can carry or pass the volleyball backward across midfield *once* per drive. This is called a "reset." A second reset is an illegal turnover. You cannot throw the ball backward across a line unless it's a legitimate pass attempt to a teammate.
+- **Resetting:** You can carry or pass the volleyball backward across a restrictor line (the midfield line or your own keeper zone line) *once* per drive. This is called a "reset." A second reset is an illegal turnover. You cannot throw the ball backward across a restrictor line unless it's a legitimate pass attempt to a teammate or a shot on your opponent's hoops. (Rule `7.4.3`)
 - **Shooting:** A goal is good if the *entire* volleyball passes through a hoop. It can go from front-to-back or back-to-front. (Rule `4.1.1`)
 
 **Defensive Play:**
@@ -42,7 +42,7 @@ As a **Chaser** (white headband) or **Keeper** (green headband), your primary jo
 The Keeper Zone is the area from your endline to the keeper zone line. When you are the **Keeper** (green headband) inside this zone, you have special powers, but only until your team takes the volleyball out of the zone.
 
 **Keeper Powers (While "Protected"):** (Rule `7.2.2.A`)
-1.  **Dodgeball Immunity:** You cannot be knocked off stick by a beater's dodgeball. This protection is absolute as long as you are in your zone, regardless of whether you are on offense or defense.
+1.  **Dodgeball Immunity:** You cannot be knocked off stick by a beater's dodgeball. This protection is not absolute: it lasts only until anyone on your team possesses the volleyball outside the keeper zone, even if you are still standing in your zone.
 2.  **Possession Immunity:** Once you have *sole possession* of the volleyball, opposing chasers cannot tackle you or try to steal the ball.
 
 **Losing Your Powers:**
@@ -61,7 +61,7 @@ Stay on the field by avoiding these common penalties.
 |----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
 | **Illegal Contact from Behind**                    | Pushing, wrapping, or charging an opponent in the back.                                                         | **Yellow Card** (Standard Contact Penalty)     |
 | **Contacting a Helpless Receiver**                 | Pushing a player who is jumping to catch a pass. *Tackling them is a Red Card.*                                 | **Yellow Card** or **Red Card**                |
-| **Interacting with Dodgeballs**                    | Kicking or swatting a dodgeball. You can block a live dodgeball with the volleyball, but that's it.             | **Yellow Card** (Interposition Interference)   |
+| **Interacting with Dodgeballs**                    | Kicking or grabbing a dodgeball. You can block a live dodgeball with the volleyball or shield (let it hit you), but that's it. | **Yellow Card** (Interposition Ball Interference); swatting is a **Blue Card** |
 | **Delay of Game**                                  | Not advancing the volleyball with purpose; the keeper not moving the ball out of the zone quickly.              | **Blue Card + Volleyball Turnover**            |
 | **Illegal Reset**                                  | Carrying or passing the ball back over midfield a second time in one possession.                                | **Volleyball Turnover**                        |
 | **Goaltending**                                    | As a chaser, reaching through one of your own hoops from the back to block a shot. Only the keeper can do this. | **Good Goal** is awarded to the other team.    |

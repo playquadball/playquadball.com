@@ -40,7 +40,7 @@ The keeper has special powers while in their zone:
 
 - **Possession immunity** - immune to physical contact when holding the volleyball
 - **Beat immunity** - can't be knocked off stick by dodgeballs
-- **Limited duration** - powers end when the volleyball leaves the zone
+- **Limited duration** - powers end once a player on the keeper's team possesses the volleyball outside the keeper zone
 
 ### Physical Contact Rules
 - Contact must be initiated from the **front only**
@@ -63,7 +63,7 @@ The keeper has special powers while in their zone:
 
 ### Seeker Release
 - At exactly 20:00, seekers enter from their penalty boxes
-- Flag runner enters the field carrying the flag
+- The flag runner enters the pitch carrying the flag between the 19- and 20-minute marks
 - Game continues until flag is caught and end-game sequence is resolved
 
 ### Ending the Game
@@ -71,7 +71,7 @@ The game enters its final phase when a seeker legally catches the flag:
 
 - If the catching team has more points after the 30-point bonus, they win immediately
 - If the catching team is tied or behind after the flag catch, the game proceeds to overtime
-- In overtime, teams play to reach a "target score" (losing team's score + 30 points)
+- In overtime, teams play to reach a "target score" (non-catching team's score + 30 points)
 
 ## Penalties
 
@@ -80,7 +80,7 @@ Common penalties include:
 - **Back-to-Hoops** - Minor infractions, player resets
 - **Blue Card** - Procedural fouls, 1-minute penalty
 - **Yellow Card** - Various fouls including contact, procedural violations, and rule infractions, 1-minute penalty  
-- **Red Card** - Serious fouls, separate from ejection (which is a distinct penalty type)
+- **Red Card** - Serious fouls, 2-minute penalty served by a substitute; the carded player is ejected
 
 ## Time Rules
 

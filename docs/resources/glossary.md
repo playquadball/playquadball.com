@@ -8,13 +8,13 @@ Essential terms and definitions for understanding quadball.
 
 **Drive** - An offensive possession, from gaining the volleyball until losing it or scoring
 
-**Flag Catch** - A seeker gaining sole possession of the flag, ending the game
+**Flag Catch** - A seeker gaining sole possession of the flag, scoring 30 points (ends the game if it gives the catching team the lead)
 
 **Off Stick** - State when a player cannot participate in play (must reset at hoops)
 
 **On Stick** - State when a player can legally participate in play
 
-**Reset** - (1) Going back to hoops after being off stick (2) Passing ball backward legally
+**Reset** - (1) Going back to hoops after being off stick (2) Moving the volleyball backward across a restrictor line (one allowed per drive)
 
 **Seeker Floor** - First 20 minutes of game time when seekers cannot play
 
@@ -74,7 +74,7 @@ Essential terms and definitions for understanding quadball.
 
 ## Special Rules & Concepts
 
-**Dodgeball Immunity** - Keeper's protection from being beaten while in zone
+**Dodgeball Immunity** - Protection from being beaten, held by a protected keeper in their own zone or by a beater claiming the third dodgeball
 
 **Gender Maximum** - Rule limiting same-gender players (4 max, 3 during seeker floor and in overtime)
 
@@ -84,7 +84,7 @@ Essential terms and definitions for understanding quadball.
 
 **Possession Immunity** - Keeper's protection from tackles in zone
 
-**Third Dodgeball** - Special state when teams each control one dodgeball
+**Third Dodgeball** - The only free dodgeball when one team possesses the other two
 
 ## Common Abbreviations
 
@@ -106,7 +106,7 @@ Essential terms and definitions for understanding quadball.
 
 **Game Time** - Official clock that stops during stoppages
 
-**Overtime** - Extra play period if tied after flag catch
+**Overtime** - Extra play period when the flag catch does not give the catching team the lead
 
 **Penalty Time** - Clock for penalty box duration
 
@@ -120,7 +120,7 @@ Essential terms and definitions for understanding quadball.
 
 **No Goal** - Disallowed scoring attempt
 
-**Target Score** - Points needed to win in overtime (loser's score + 30)
+**Target Score** - Score that ends overtime (non-catching team's score + 30)
 
 ---
 

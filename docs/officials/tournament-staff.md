@@ -12,7 +12,7 @@ Tournament staff are responsible for ensuring all fields meet IQA standards befo
 
 **Field & Pitch Requirements:**
 
-- **Dimensions:** Verify pitch is 33m x 60m. Keeper zone lines are **16.5m from the endlines** (13.5m from midfield). Hoops are on the endlines. (Rules `2.1.1`, `2.1.3`, `2.2.3`)
+- **Dimensions:** Verify pitch is 33m x 60m. Keeper zone lines are **11m from the midfield line** (19m from the endlines). Hoops are on the goal lines (16.5m from midfield). (Rules `2.1.1`, `2.1.3`, `2.1.4`, `2.2.3`)
 - **Player Area:** Ensure the 44m x 66m player area is clear of all non-essential obstacles (bags, water bottles, spectators). The scorekeeper's table must be outside this area. (Rule `2.1.12.B`)
 - **Hoop Standards:**
     - **Positioning:** Hoops must be on the goal line at the correct spacing and orientation (short, tall, medium). (Rule `2.2.3`)
@@ -45,7 +45,7 @@ The TD sets event-wide equipment policies. Referees enforce these policies on a 
 
 ### **3. Pre-Tournament & Event-Wide Responsibilities**
 
-- **Team Staff Limits:** The default number of non-playing team staffers (e.g., coaches) is three. The TD may, at their discretion, expand this limit. (Rule `1.1.2.A`)
+- **Team Staff Limits:** The TD may, at their discretion, limit the number of non-playing team staffers (e.g., coaches) allowed in the player area, but not to fewer than three. (Rule `1.1.2.A`)
 - **Coin Toss Determination:** The TD may set a consistent event-wide method for determining which team calls the pre-game coin toss, overriding the default "farthest traveled" rule. (Rule `3.1.2.A.i`)
 - **Heat Procedure:** The TD is responsible for checking the weather forecast and mandating the use of heat stoppages for all games if conditions are met per the rulebook appendix. (Rule `3.3.5`)
 - **Communication:** All discretionary event-wide policies (e.g., expanded team staff limits, custom coin toss methods) must be communicated clearly to all participating teams well in advance of the event.
@@ -100,7 +100,7 @@ While referees manage game-level safety, the TD holds ultimate authority over ev
 
 The following logistical decisions fall under the authority of the Event Director:
 
-- **Benches & Coaching Areas:** TDs can elect to expand the size of team benches for all fields at the event. (Rule `2.1.8.A`)
-- **Staff Access:** The TD determines which event staff members are given access to the player area. (Rule `2.1.12.C.iii`)
+- **Benches & Coaching Areas:** TDs can elect to expand team benches across the player area boundary to be up to 7m in width; both benches on the same pitch must be the same size. (Rule `2.1.8.A`)
+- **Staff Access:** Event staff may be given access to the player area at the discretion of the TD or the Head Referee. (Rule `2.1.12.C.iii`)
 - **Scoresheet Certification:** While referees and captains sign the scoresheet to confirm the score, the TD is responsible for collecting, auditing, and archiving these official documents.
 - **Incident Reporting:** The TD is the recipient of all formal incident reports from Head Referees (e.g., for red cards or serious injuries). The TD is then responsible for convening any necessary disciplinary committees and determining further sanctions, such as multi-game suspensions, that apply beyond the initial game ejection.

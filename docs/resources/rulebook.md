@@ -53,14 +53,14 @@ Starting play, stoppages, timing, ending games, forfeits and suspensions
 ### Section 4: Scoring
 Goal scoring rules, restarts after goals, broken hoops, flag catch procedures
 
-### Section 5: Dodgeballs and Being Off Stick
+### Section 5: Dodgeballs and Knocking Players Off Stick
 Beat mechanics, back-to-hoops procedure, natural motion, immunity rules
 
 ### Section 6: Physical Contact and Interactions
 Legal contact, specific contact rules, seeker interactions, unsporting conduct
 
 ### Section 7: Boundaries and Balls
-Ball usage rules, keeper zone, offensive/defensive play, pace of play
+Ball usage rules, keeper zone, offensive/defensive play, pace of play, boundaries
 
 ### Section 8: The Flag Runner
 Flag runner role, requirements, timing, being ruled down

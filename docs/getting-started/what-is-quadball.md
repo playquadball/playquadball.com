@@ -27,7 +27,7 @@ Unlike most sports, quadball has **four balls in play simultaneously**:
 
 - **1 Volleyball** - used to score goals worth 10 points
 - **3 Dodgeballs** - used to temporarily remove opponents from play
-- **1 Flag** - captured to trigger end-game sequence and award 30 points
+- **1 Flag** - enters play between the 19- and 20-minute marks; captured to trigger end-game sequence and award 30 points
 
 ### Full Contact with Strategy
 Quadball combines the strategic elements of sports like rugby and basketball with the tactical complexity of managing multiple objectives simultaneously. Players must think about ball possession, field position, and timing while engaging in full-contact play.

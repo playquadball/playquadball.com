@@ -54,10 +54,10 @@ Use this checklist at least 30 minutes prior to the scheduled game time.
 | Item                      | Rule Ref. | Standard                                                                                                                                                                     | Check |
 | ------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | **Pitch Boundaries**      | `2.1.1`   | 33m x 60m rectangle. Clearly marked with cones or lines. No ambiguity.                                                                                                       | \[ ]  |
-| **Keeper Zone Lines**     | `2.1.3`   | Marked at 16.5m from the endlines (which is **13.5m from the midfield line**).                                                                                                | \[ ]  |
+| **Keeper Zone Lines**     | `2.1.3`   | Marked at **11m from the midfield line** on either side (which is 19m from the endlines).                                                                                     | \[ ]  |
 | **Midfield Line**         | `2.1.2`   | Clearly bisects the pitch.                                                                                                                                                   | \[ ]  |
 | **Player Area**           | `2.1.12`  | Player area (44m x 66m) must be clear of all non-essential obstacles (bags, water bottles, spectators). Scorekeeper's table must be outside this area.                          | \[ ]  |
-| **Hoop Positioning**      | `2.2.3`   | Hoops are on the endline (**30m from midfield**). Tall hoop is central. Short hoop is on the left, medium on the right (when facing from midfield). Spacing is 2.75m apart.       | \[ ]  |
+| **Hoop Positioning**      | `2.2.3`   | Hoops are on the goal line (**16.5m from midfield**). Tall hoop is central. Short hoop is on the left, medium on the right (when facing from midfield). Spacing is 2.75m apart.   | \[ ]  |
 | **Hoop Stability & Safety** | `2.2.1`   | Hoops are freestanding and stable. No dangerous materials (metal/concrete posts/bases). No sharp edges. Hoops are at correct heights (Short: ~91cm, Mid: ~137cm, Tall: ~183cm). | \[ ]  |
 | **Ball Positions**        | `2.1.11`  | Volleyball is at the center of the midfield line. One Dodgeball is at the intersection of midfield and the volleyball runner start line. One Dodgeball is at each keeper zone line midpoint. | \[ ]  |
 | **Ground Conditions**     | N/A       | Field is checked for hazards: holes, sprinkler heads, sharp debris, excessively muddy or slippery conditions that pose a danger to players.                                    | \[ ]  |
@@ -97,7 +97,7 @@ Thorough equipment checks prevent illegal advantages and protect players from in
 | **Headbands**         | `2.5.3`          | Correct color for position. Worn on the forehead. Clearly visible. Not worn over a hat with conflicting colors.                                                      | Player wearing wrong color; headband on arm/neck; hidden by hair.                                                         |
 | **Jerseys & Numbers** | `2.5.2`, `2.5.4` | Uniform color. Unique number (0-99). No yellow/gold or black/white vertical stripes. Number clearly visible on back.                                                | Duplicate numbers (`BlueCard` to captain, `Rule 2.5.4.B`), illegal colors.                                                |
 | **Mouthguards**       | `2.5.2.E`        | Must be worn. Must cover biting surfaces and protect teeth/gums. **"No mouthguard, no play."**                                                                          | Player holding it in hand or sock. Cut-down or "pacifier" style guards are illegal.                                       |
-| **Forbidden Equipment** | `2.5.10`         | **NO JEWELRY.** Check for rings, necklaces, earrings. (Exception: flush plastic retainers). No hard casts, no recording devices, no grip substances.                    | Taped-over rings (`RedCard`), wearing a smartwatch (`Ejection`).                                                            |
+| **Forbidden Equipment** | `2.5.10`         | **NO JEWELRY.** Check for rings, necklaces, earrings. (Exception: flush plastic retainers). No hard casts, no recording devices, no grip substances.                    | Taped-over rings (`Ejection` for forbidden jewelry), wearing a smartwatch (`RedCard` for forbidden equipment).              |
 | **Padding/Braces**    | `2.5.5`          | Must pass the "knock test" (no hard knock sound). Must be ≤ 2.5cm thick. Hard elements on braces must be fully covered and pass the knock test. Shin guards under socks. | Exposed metal/hard plastic on a brace. Padding that is too hard.                                                          |
 | **Game Balls**        | `2.3`            | Volleyball and Dodgeballs must be properly inflated (not rock-hard, not flat). Flag must be a ball in a sock (25-30cm tail).                                           | Over-inflated dodgeballs (dangerous), deflated volleyball (affects play).                                                 |
 
@@ -113,10 +113,10 @@ The pre-game meeting (`Rule 3.1.1`) is the Head Referee’s opportunity to estab
 
 **Meeting Agenda:**
 
-1.  **Introductions:** Introduce yourself and your officiating crew. Identify the Speaking Captain for each team. Remind them they are the *only* player who can discuss calls during stoppages.
+1.  **Introductions:** Introduce yourself and your officiating crew. Identify the Speaking Captain for each team. Remind them that they speak for the team; other players may only speak to officials on their own behalf.
 2.  **Coin Toss (`3.1.2`):**
-    - Identify the visiting/designated "calling" team.
-    - Winner of the toss chooses one: Defend a side, choose volleyball runner start position, or choose dodgeball runner start position. Loser chooses from the remaining options.
+    - Identify the "calling" team (by default, the team that traveled farthest; the event director may set a different method).
+    - Winner of the toss chooses one: Defend a side, have their volleyball runner choose their starting position first, or have their dodgeball runner choose their starting position first. Loser chooses from the remaining options.
 3.  **Point of Emphasis:** Briefly mention 1-2 key points for the game (e.g., "We will be watching contact around helpless receivers closely," or "Captains, ensure your substitutes are legal.").
 4.  **Confirm Gender & Flag Runner:**
     - Ask if there are any players the officials should be aware of regarding the gender maximum rule (`1.2.3`).
@@ -204,7 +204,7 @@ Accurate timekeeping is a cornerstone of a fairly administered game. The Head Re
 | **Timeout Request**   | Any Time   | `3.3.4.A`  | Speaking Captain can request during any existing stoppage.                                                                                                              |
 | **Illegal Timeout**   | N/A        | `3.3.4.A.v`| Requesting a timeout when not allowed (e.g., during active play after 19:00, or second timeout for a team) is a **Blue Card**.                                          |
 | **Seeker Report**     | ~19:00     | `3.4.2.C`  | Timekeeper should announce "19 minutes." Both teams' seekers should report to the scorekeeper's table. They are substitutes and must not enter the pitch.                   |
-| **Flag Runner Enters**| 19:00      | `3.4.2.D`  | Flag Runner enters the player area and prepares.                                                                                                                        |
+| **Flag Runner Enters**| 19:00-20:00 | `3.4.2.D`  | Flag Runner must enter the player area between the 19- and 20-minute marks and prepares.                                                                                |
 | **Seeker Release**    | 20:00:00   | `3.4.2.E`  | At the exact end of the seeker floor, Timekeeper releases seekers from their respective penalty box areas onto the pitch.                                                 |
 | **Seeker False Start**| Pre-20:00  | `3.4.2.C`  | A seeker entering the pitch before being released by the timekeeper is a **Blue Card**. Penalty time starts at 20:00.                                                    |
 | **Heat Stoppage**     | 15:00, 25:00, etc. | `3.3.5`    | If heat procedures are in effect, HR stops play at the end of the current drive once the trigger time is reached. The first stoppage is 4 mins, subsequent are 2 mins. |
@@ -270,7 +270,7 @@ A goal is ONLY good if ALL of the following are true at the moment the ball pass
 
 **Goaltending (`Rule 4.1.2`):**
 
-- **Definition:** A non-keeper chaser reaches *through their own hoop from the back* to block a shot, or touches a ball that is already partway through a hoop.
+- **Definition:** A player in their own keeper zone, other than the keeper, reaches *through their own hoop from the back* to block a shot, or touches a ball that is already partway through a hoop.
 - **Ruling:** The goal is awarded as if it were good. Play stops and restarts as a normal goal.
 - **Referee Cue:** Watch for defenders' hands near their own hoops when a shot is imminent.
 
@@ -283,8 +283,9 @@ A goal is ONLY good if ALL of the following are true at the moment the ball pass
     - Fix the hoop when play moves away from the area.
     - Stop play immediately if all three hoops are down or if a broken hoop poses a safety hazard.
 - **Penalties (`4.3.3`):**
-    - **Blue Card:** Recklessly or repeatedly dislodging hoops.
-    - **Red Card:** *Intentionally* dislodging a hoop to prevent a score. This is a serious act of foul play.
+    - **Blue Card:** Unintentionally dislodging hoops repeatedly.
+    - **Yellow Card:** *Recklessly* dislodging a hoop.
+    - **Red Card:** *Intentionally* dislodging a hoop. This is a serious act of foul play.
 
 **Referee Tip:** Communication is key. When a goal is scored, every official in the vicinity needs to form an opinion and signal. For a chaotic play with multiple potential infractions, a quick conference between officials is better than a hasty, incorrect call.
 
@@ -413,9 +414,9 @@ A dodgeball becomes live the moment it is thrown, kicked, or intentionally prope
 
 2.  **Goes out of bounds.**
 
-3.  **Is caught by an opposing beater.**
+3.  **Is caught.**
 
-4.  **Is blocked by a held ball and then caught by the blocker's teammate beater.**
+4.  **Is knocked loose by an opponent's body, another dodgeball, or the volleyball.**
 
 **What Makes a Dodgeball DEAD?**
 
@@ -459,6 +460,7 @@ No penalty is given if:
 
 1.  **Player Ducks Into It:** The struck player significantly alters their head's position *after* the throw has started, putting themselves in the ball's path.
 2.  **Negligible Force:** The contact is a minor graze with no force.
+3.  **Distance Throw:** The ball was propelled without excessive force from approximately 5 meters or farther away.
 
 **Referee Judgment:** This call requires significant discretion. Consider the distance, the thrower's intent, the player's movement, and the force of the impact. When in doubt, prioritize player safety.
 
@@ -475,7 +477,7 @@ The third dodgeball rule (`Rule 5.5.1`) is designed to break up a stalemate wher
 ALL three of the following conditions must be met:
 1.  One team possesses **two** dodgeballs.
 2.  The other team possesses **zero** dodgeballs.
-3.  The third dodgeball is on the ground and **DEAD**.
+3.  The third dodgeball is unpossessed (free) and **DEAD**.
 
 **Third Dodgeball Interference (`Rule 5.5.1.B`):**
 
@@ -487,7 +489,8 @@ The team with two dodgeballs (the "possessing team") **CANNOT** interact with th
 **Penalty for Third Dodgeball Interference:**
 This is a major penalty. Play stops.
 - **Back-to-Hoops** for the fouling player.
-- **Turnover of all held dodgeballs:** The two dodgeballs held by the fouling team are turned over.
+- **Volleyball turnover.**
+- **Double dodgeball turnover:** Two dodgeballs (chosen at the referee's discretion, generally including the third dodgeball) are turned over.
 
 #### **Dodgeball Immunity: Breaking the Stalemate**
 
@@ -537,9 +540,9 @@ Officiating the seeker-flag runner (FR) interaction requires intense focus from 
 
 **The Seeker Floor & Release (`Rule 3.4.2`):**
 
-- **0:00 - 19:00:** Seeker Floor. No seekers in play.
+- **0:00 - 20:00:** Seeker Floor. No seekers in play.
 - **~19:00:** Seekers report to the scorekeeper's table. They are substitutes.
-- **19:00:** The FR enters the pitch.
+- **19:00 - 20:00:** The FR is released onto the pitch from the scorekeeper's table.
 - **20:00:** Timekeeper releases seekers onto the pitch.
 
 **Referee Focus:** The primary foul to watch for is a **Seeker False Start (`BlueCard`, `3.4.2.C`)**, where a seeker enters the pitch before being released.
@@ -687,7 +690,7 @@ graph TD
 **2. Charge (`Rule 6.2.3`)**
 
 - **Definition:** Forcefully making contact with the body (torso/shoulder), not the arms.
-- **Legality:** Must be from the front. Cannot be on an opponent *without* a ball (unless you are a beater attempting a wrap). Cannot lead with a sharp point (elbow/shoulder).
+- **Legality:** Must be from the front. Cannot be on an opponent *without* a ball unless the charging player has possession of a ball themselves (a beater without a ball may only initiate contact by attempting a wrap). Cannot lead with a sharp point (elbow/shoulder).
 - **Referee Cue:** This is about momentum. Look for a player running *through* an opponent. Distinguish this from a body block, where the player absorbs contact.
 
 **3. Wrap (`Rule 6.2.4`)**
@@ -771,7 +774,7 @@ A key part of a referee's job is game management, which includes policing player
 **Levels of Unsporting Conduct:**
 
 1.  **Standard Unsportsmanlike Conduct (`6.5.1`) - Yellow Card**
-    - **Definition:** Taunting, rude or antagonistic behavior, posturing, "in your face" celebrations directed at an opponent. Use of explicit language not directed at anyone in particular.
+    - **Definition:** Taunting, rude or antagonistic behavior, posturing, "in your face" celebrations directed at an opponent. Explicit or vulgar language directed at another person, when used solely for emphasis rather than for its meaning.
     - **Example:** A chaser scores a goal, then runs up to the defender and yells "You can't guard me!"
 
 2.  **Egregious Unsportsmanlike Conduct (`6.5.1.B/C`) - Red Card**
@@ -783,9 +786,9 @@ A key part of a referee's job is game management, which includes policing player
         *   Threats of physical violence.
 
 3.  **Internal Unsportsmanlike Conduct (`6.5.2`)**
-    - **Definition:** Conduct directed at oneself or one's own teammates.
+    - **Definition:** Conduct that is undirected or directed solely at oneself or one's own teammates.
     - **Ruling:** This is generally not penalized unless it is either:
-        *   Repeated use of explicit language loud enough to be disruptive: **Blue Card**.
+        *   Repeated use of explicit or vulgar language: **Blue Card**.
         *   Egregious (e.g., threatening a teammate): **Ejection**.
 
 #### **Interacting with Officials: A Non-Negotiable**
@@ -796,7 +799,7 @@ Player and staff interactions with the officiating crew must be respectful. You 
 
 - **Disrespecting an Official (`10.3.1.B`):** Includes arguing calls, dismissive gestures, sarcastic comments, and persistently questioning decisions.
     - **Penalty:** **Blue Card** or **Yellow Card**, at the HR's discretion.
-    - **Referee Action:** The Speaking Captain is the *only* person who can discuss a call with the HR during a stoppage. Any other player who approaches to argue should be immediately penalized.
+    - **Referee Action:** The Speaking Captain speaks for the team when discussing a call with the HR during a stoppage; other players may speak to officials only on their own behalf (`Rule 1.1.1`). Any player who persistently argues should be penalized.
 - **Disregarding an Official's Directive (`10.3.1.A`):** Failing to follow a clear instruction (e.g., "Back up 3 meters," "Go back to your bench," "Stop talking").
     - **Penalty:** **Yellow Card**.
 - **Intentionally Contacting an Official (`6.1.13.E`):** Any non-accidental, forceful physical contact with an official (other than the Flag Runner).
@@ -827,9 +830,9 @@ The penalty system is the primary tool for rule enforcement. Referees must know 
 | **Repeat Procedure**               | `9.1.2`   | No stoppage. Player is instructed to correctly re-do the failed procedure (e.g., substitution) before re-engaging in play.            | Minor substitution violations.                                                                                             |
 | **Back-to-Hoops**                  | `9.1.3`   | No stoppage. Player sent back to touch their hoops. Any ball propelled by the player after the foul is turned over.                   | Minor contact, illegal pursuit of FR, illegal reset, inbounding violations.                                                |
 | **Turnover**                       | `9.1.4`   | Can be with or without stoppage. Possession of the relevant ball is given to the opposing team.                                   | Illegal reset, stalled volleyball, natural motion violation.                                                               |
-| **Blue Card (1-min Penalty)**      | `9.1.5.C` | Stop play. Player sent to penalty box for 1 min of game time OR until the opposition scores. Team plays down a player.             | Procedural fouls: Delay of Game, Illegal Substitution, False Start, Sideline Infraction.                                   |
-| **Yellow Card (1-min Penalty)**    | `9.1.5.C` | Stop play. Player sent to penalty box for 1 min of game time OR until the opposition scores. **Two yellows = a red card ejection.** | Safety/Intentional fouls: Standard Illegal Contact, Unsportsmanlike Conduct, Helpless Receiver, Illegal Headbeat.          |
-| **Red Card (2-min Penalty + Ejection)** | `9.1.5.B` | Stop play. Player is ejected from the game. A substitute serves a **full 2 minutes** in the penalty box (not released on a goal). | Egregious/Dangerous fouls: Excessive Force, Intentional Hoop Dislodging, Fighting, Egregious Unsporting Conduct, Spitting. |
+| **Blue Card (1-min Penalty)**      | `9.4.1.C` | Stop play. Player sent to penalty box for 1 min of game time OR until the opposition scores. Team plays down a player.             | Procedural fouls: Delay of Game, Illegal Substitution, False Start, Sideline Infraction.                                   |
+| **Yellow Card (1-min Penalty)**    | `9.4.1.C` | Stop play. Player sent to penalty box for 1 min of game time OR until the opposition scores. **Two yellows in one game = ejection** (the replacement serves the penalty). | Safety/Intentional fouls: Standard Illegal Contact, Unsportsmanlike Conduct, Helpless Receiver, Illegal Headbeat.          |
+| **Red Card (2-min Penalty + Ejection)** | `9.4.1.B` | Stop play. Player is ejected from the game. A substitute serves a **full 2 minutes** in the penalty box (not released on a goal). | Egregious/Dangerous fouls: Excessive Force, Intentional Hoop Dislodging, Fighting, Egregious Unsporting Conduct, Spitting. |
 | **Ejection**                       | `9.1.6`   | Player is removed from the game but no penalty time is served by a substitute.                                                    | Internal unsportsmanlike conduct, wearing forbidden jewelry, physical altercations with teammates.                         |
 
 #### **The Carding Procedure (`Rule 9.1.5`)**
@@ -861,7 +864,7 @@ Managing the penalty box (PB) is a primary duty of the Timekeeper and a key resp
 - **Immediate Procession:** The carded player must go to the PB immediately. Delaying is a **Yellow Card** (`Failing to immediately proceed to the penalty box`).
 - **Keeper Penalized:** If the keeper receives a card, they **must** switch their green headband with another chaser on the field *before* going to the PB. Their team cannot be without a keeper. The Head Referee should facilitate this exchange promptly to ensure the game restart is not unduly delayed.
 - **Substitute Fouls (`9.4.5`):** If a substitute on the bench receives a card:
-        1.  The speaking captain must designate a player of the same position currently on the pitch.
+        1.  The speaking captain must designate a player currently in play who is not already serving penalty time (not the keeper, unless no other choice avoids a gender maximum violation).
         2.  If the fouling sub is *not* ejected, they enter the game for the designated player, and the designated player goes to the bench. The sub serves their own time.
         3.  If the fouling sub *is* ejected, the designated player goes to the PB to serve the time.
 
@@ -914,15 +917,16 @@ Advanced officiating involves not just seeing fouls, but understanding their imp
 
 1.  **Foul Occurs:** A defensive player commits a clear Blue or Yellow card-level foul (e.g., illegal contact from behind) on the ball carrier.
 2.  **HR Recognizes Advantage:** The HR sees the ball carrier is still on their feet, has possession, and has a scoring opportunity.
-3.  **Call Advantage:** The HR shouts **"ADVANTAGE!"**, throws a penalty flag or other marker to the spot of the foul, and raises one arm straight up. Play continues.
+3.  **Call Advantage:** The HR shouts **"ADVANTAGE!"**, throws a marker to the spot where the volleyball was at the time of the foul, and raises one arm straight up. Play continues.
 4.  **Advantage Abates (Ends):** The advantage period ends when the opportunity is lost. This happens if:
     - The fouling team gains possession of the volleyball.
     - The fouled team scores a good goal.
     - The attack stagnates (the fouled team is no longer actively moving to score).
     - The fouled team commits a foul of their own.
+    - There is a flag catch by either team.
 5.  **Adjudication:** Once advantage abates, the HR stops play.
     - **If a Goal Was Scored:** The goal counts. The penalty is still assessed (player goes to the box), but there is no volleyball turnover (`9.3.2`).
-    - **If No Goal Was Scored:** The penalty is assessed (card, etc.). The volleyball is returned to the fouled team at the spot of the original foul (where the marker was thrown) (`9.5.2`).
+    - **If No Goal Was Scored:** The penalty is assessed (card, etc.). The fouled team's ball carrier is returned to the location of the advantage marker (where the volleyball was at the time of the foul) and given the volleyball (`9.5.2`).
 
 #### **Delayed Penalties (`Rule 9.6`)**
 
@@ -985,7 +989,7 @@ This transition must be swift and orderly.
 1.  **Stoppage Continues:** Do not restart play yet.
 2.  **Officials Removed:** The Flag Runner leaves the player area.
 3.  **Seekers Removed:** Both seekers return to their benches. They are now substitutes and not in play.
-    - If a seeker was in the penalty box, they must switch positions with a player on the field, who then returns to the bench. The original seeker serves the penalty time in their new position.
+    - If a seeker was in the penalty box, they must switch positions with a player on the field (other than the keeper), who then returns to the bench. The original seeker serves the penalty time in their new position.
 4.  **Set the Target Score:** The Head Referee calculates and announces the target score. The target is the **non-catching team's current score + 30 points**.
 5.  **Announce to Field:** The HR must clearly announce to both teams and the scorekeeper: "The score is [Team A] to [Team B]. The target score is [Target]. The first team to [Target] wins."
 6.  **Restart Play:** Use the standard restart procedure (`3.3.3`). All other players remain where they were when the catch was made.

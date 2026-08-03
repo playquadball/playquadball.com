@@ -32,7 +32,7 @@ A "beat" only counts if the dodgeball is **LIVE**.
 **Dodgeball Rules to Live By:**
 
 - **One Ball at a Time:** You can only hold one dodgeball. The only exception is if you're catching an incoming dodgeball while already holding one. You must immediately drop one.
-- **No Headshots:** Intentionally throwing at an opponent's head or neck is illegal unless they duck into the path of the ball.
+- **No Headshots:** A throw whose first contact is an opponent's head or neck is an illegal headbeat, unless they move their head into the path of the ball, the contact is with negligible force, or the throw was made without excessive force from roughly 5 meters or farther away.
     - **Penalty:** **Yellow Card** for an illegal headbeat, **Red Card** if thrown with excessive force. (Rule `5.2.6`)
 - **Struck Beater:** If you are hit by a live dodgeball, you are a "struck beater." You can try to **catch** the dodgeball that hit you. If you succeed, you are safe! If you fail (it hits the ground), you are beat and must go back to your hoops. While "struck," you cannot throw your own dodgeball and must drop any you are holding. (Rule `5.4.3`)
 
@@ -69,7 +69,7 @@ This is a critical strategic rule.
 | Foul/Violation                              | Common Situation                                                                                             | Penalty                                                                 |
 |---------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
 | **Illegal Headbeat**                        | Throwing a dodgeball that hits an opponent's head or neck first.                                             | **Yellow Card** (or **Red Card** for excessive force)                    |
-| **Third Dodgeball Interference**            | Your team has 2 dodgeballs and you touch, kick, or stand over the 3rd dead dodgeball on the ground.           | **Back-to-Hoops** for you + **Turnover** of your team's two held dodgeballs. |
+| **Third Dodgeball Interference**            | Your team has 2 dodgeballs and you touch, kick, or stand over the 3rd dead dodgeball on the ground.           | **Back-to-Hoops** for you + **Turnover** of the volleyball and two of your team's dodgeballs. |
 | **Immunity Violation**                      | Claiming immunity and then doing something other than immediately retrieving the third dodgeball.            | **Blue Card**                                                           |
-| **Interacting with the Volleyball**         | Touching, kicking, or blocking the volleyball. You can only hit it with a thrown dodgeball.                  | **Dodgeball Turnover** (You lose the ball you're holding).                |
+| **Interacting with the Volleyball**         | Touching, kicking, or blocking the volleyball. You can only hit it with a thrown dodgeball.                  | **Yellow Card** (Interposition Ball Interference); **Turnover** if unintentional. |
 | **Playing while Off Stick**                 | Throwing a dodgeball after you've already been beat.                                                         | **Blue Card** or **Yellow Card**                                          |
